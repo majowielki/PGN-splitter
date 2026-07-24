@@ -1,0 +1,33 @@
+# ---- .NET ----
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+.vs/
+TestResults/
+coverage/
+*.coverage
+*.trx
+
+# ---- Node / Vite (frontend) ----
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- Środowisko / sekrety (na wszelki wypadek — projekt lokalny bez sekretów) ----
+.env
+.env.*
+!.env.example
+
+# ---- IDE / OS ----
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

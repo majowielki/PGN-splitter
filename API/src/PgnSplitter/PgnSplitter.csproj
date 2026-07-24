@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <!-- Wspólne właściwości (TargetFramework, Nullable, TreatWarningsAsErrors) w Directory.Build.props -->
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.3" />
+    <!--
+      Przypięcie Microsoft.OpenApi do 2.11.0 nadpisuje podatny transitive 2.0.0
+      (advisory NU1903 / GHSA-v5pm-xwqc-g5wc), który inaczej ciągnie Swashbuckle.
+      2.11.0 jest w tym samym majorze co wymagane 2.x, więc API zgodne.
+    -->
+    <PackageReference Include="Microsoft.OpenApi" Version="2.11.0" />
+  </ItemGroup>
+
+</Project>

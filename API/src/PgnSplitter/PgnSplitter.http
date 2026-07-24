@@ -1,0 +1,19 @@
+@host = http://localhost:5080
+
+### Health
+GET {{host}}/api/v1/health
+Accept: application/json
+
+### Rozbicie: dwa źródła (białe + czarne), stały seed
+POST {{host}}/api/v1/pgn/split
+Content-Type: application/json
+
+{
+  "sources": [
+    { "name": "e4.pgn", "pgn": "1. e4 e5 (1... c5 2. Nf3) 2. Nf3 Nc6 3. Bb5 {Hiszpanka} a6 *", "color": "White" },
+    { "name": "caro.pgn", "pgn": "1. e4 c6 2. d4 d5 *", "color": "Black" }
+  ],
+  "options": { "removePrefixLines": true, "stripComments": false, "stripNags": false, "seed": 42 }
+}
+
+###
